@@ -4,7 +4,7 @@ What information do we want to present for the elements associated with bookmark
 
 ## Form-related elements
 
-### input, textarea, select
+### input, select, textarea
 
 * if [id], get label[for="<id>"] and get the label's text content
 * input[type="submit|reset"] get value attribute (also note: has default value)
@@ -15,7 +15,7 @@ What information do we want to present for the elements associated with bookmark
 
 ### label
 
-* get descendant input, textarea, select
+* get descendant input, select, textarea elements
 
 Possibly look for all label elements with "for" attributes.
 
