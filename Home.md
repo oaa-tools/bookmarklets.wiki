@@ -5,5 +5,23 @@ What information do we want to present for the elements associated with bookmark
 ## Form-related elements
 
 ### input, textarea, select
-* if [id], get label[for="<id>"]
+
+* if [id], get label[for="<id>"] and get the label's text content
+* input[type="submit|reset"] get value attribute (also note: has default value)
+
+### button
+
+* get text content
+
+### label
+
+* get descendant input, textarea, select
+
+Possibly look for all label elements with "for" attributes.
+
+Do we need a data structure for storing relationships?
+
+* element (type, id, etc.)
+* label
+* association (id/for, encapsulation, aria-labelledby, aria-label, title
 
