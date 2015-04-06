@@ -25,3 +25,6 @@ Do we need a data structure for storing relationships?
 * label
 * association (id/for, encapsulation, aria-labelledby, aria-label, title
 
+### fieldset, legend
+
+* fieldsets can be nested, and each will contribute to acc. name
